@@ -86,11 +86,11 @@ profitability and business segment performance.
 
 ### 2025 Dashboard
 
-![2025 Revenue Dashboard](reports/dashboard_2025.png)
+![2025 Revenue Dashboard](reports/fim_analytics 2025 dashboard.png)
 
 ### 2026 Dashboard
 
-![2026 Revenue Dashboard](reports/dashboard_2026.png)
+![2026 Revenue Dashboard](reports/fim_analytics 2026 dashboard.pn)
 
 
 ## Project Structure
