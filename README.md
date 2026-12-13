@@ -78,6 +78,21 @@ Developed a Power BI dashboard featuring:
 - Revenue versus estimated profit comparisons
 - Interactive year filtering
 
+
+## Power BI Dashboard
+
+Interactive dashboard analysing revenue, estimated
+profitability and business segment performance.
+
+### 2025 Dashboard
+
+![2025 Revenue Dashboard](reports/dashboard_2025.png)
+
+### 2026 Dashboard
+
+![2026 Revenue Dashboard](reports/dashboard_2026.png)
+
+
 ## Project Structure
 
 ```text
