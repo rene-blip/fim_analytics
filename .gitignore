@@ -1,0 +1,18 @@
+# Confidential business data
+data/
+*.xlsx
+*.xls
+*.csv
+*.pbix
+
+# Database credentials
+.env
+.env.*
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Notebook checkpoints
+.ipynb_checkpoints/
