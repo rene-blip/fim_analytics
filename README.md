@@ -85,12 +85,11 @@ Interactive dashboard analysing revenue, estimated
 profitability and business segment performance.
 
 ### 2025 Dashboard
-
-![2025 Revenue Dashboard](reports/fim_analytics 2025 dashboard.png)
+![2025 Dashboard](reports/fim_analytics%202025%20dashboard.png)
 
 ### 2026 Dashboard
+![2026 Dashboard](reports/fim_analytics%202026%20dashboard.png)
 
-![2026 Revenue Dashboard](reports/fim_analytics 2026 dashboard.pn)
 
 
 ## Project Structure
